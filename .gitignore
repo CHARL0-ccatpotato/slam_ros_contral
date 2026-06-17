@@ -1,0 +1,8 @@
+# Redundant zip archives (duplicates of already-extracted folders)
+pros_app-main.zip
+pros_car-main.zip
+ros2_yolo_integration-main.zip
+
+# Unity build assets over GitHub's 100MB file limit
+pros_twin_unity_win_V5/pros_twin_unity_tsai_run/PROS Twin_Data/sharedassets2.assets
+pros_twin_unity_win_V5/pros_twin_unity_tsai_run/PROS Twin_Data/sharedassets2.assets.resS
